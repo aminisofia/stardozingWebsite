@@ -5,19 +5,15 @@ body {
 /*#region header*/
 
 .header {
-    position: sticky;
-    background: linear-gradient(90deg, rgb(63, 40, 142) 0%, rgb(42, 27, 142) 50%, rgb(63, 40, 142) 100%);
-    height: 110px;
-}
+    z-index: 10;
+    position: fixed;
+    width: 100%;
+    height: 80px;
 
-.header-starbear {
-    position: absolute;
-    margin-left: auto;
-    margin-right: auto;
-    left: 0;
-    right: 0;
-    top: 15px;
-    height: 95px;
+    /*background: linear-gradient(90deg, rgba(63, 40, 142, 50%) 0%, rgba(42, 27, 142, 50%) 50%, rgba(63, 40, 142, 50%) 100%);*/
+    /*background: linear-gradient(rgb(17, 20, 75) 0%, rgb(20, 25, 80) 50%, rgb(17, 20, 75) 100%);*/
+    background: linear-gradient(90deg, rgba(14, 17, 70, 65%) 0%, rgba(9, 16, 87, 65%) 50%, rgba(14, 17, 70, 65%) 100%);
+
 }
 
 .header-icons {
@@ -25,9 +21,9 @@ body {
     height: 60px;
     display: inline-flex;
     
-    margin-left: 7px;
-    margin-top: 7px;
-    gap: 7px;
+    margin-left: 10px;
+    margin-top: 10px;
+    gap: 6px;
 }
 
 .header-icons > a {
@@ -36,12 +32,18 @@ body {
 }
 
 .header-icons > a:hover {
-    transform: scale(1.2);
+    transform: scale(1.1);
     transition: ease-in-out .1s;
 }
 
 .header-icons > a > img {
     width: stretch;
+    opacity: 90%;
+}
+
+.header-icons > a > img:hover {
+    width: stretch;
+    opacity: 100%;
 }
 
 /*#endregion */
@@ -52,15 +54,89 @@ body {
     background-image: url("Pics/backgrounds/body-bg.png");
     background-repeat: no-repeat;
     background-size: 100%;
-    align-items: center;
+    background-color: #0a0f29;
+    
+    display: flex;
+    justify-content: center;
 }
 
 .body-container {
-    background: linear-gradient(rgb(17, 20, 75) 0%, rgb(20, 25, 80) 50%, rgb(17, 20, 75) 100%);
-    height: 1000px;
+    background: linear-gradient(90deg, rgba(14, 17, 70, 95%) 0%, rgba(9, 16, 87, 95%) 50%, rgba(14, 17, 70, 95%) 100%);
+    /*height: 1000px;*/
     width: 60%;
-    border-radius: 5%;
+    border-radius: 20px;
+    
+    margin-top: 120px;
+    margin-bottom: 50px;
+    
+    /*justify-content: center;*/
+    /*justify-items: center;*/
 }
+
+.body-header-image {
+    width: 65%;
+    
+    display: block;
+    margin: 20px auto;
+}
+
+.body-section {
+    margin: 10px auto;
+}
+
+/*#endregion */
+
+/*#region wishlist section*/
+
+.wishlist-section {
+    width: 70%;
+    
+    display: flex;
+    column-count: 2;
+    column-gap: 5%;
+}
+
+.wishlist-gif {
+    width: 20vw;
+    max-width: 200px;
+    border-radius: 10px;
+}
+
+.wishlist-button {
+    background-color: black;
+    border-radius: 10px;
+
+    width: stretch;
+    height: 5vw;
+    
+    display: flex;
+    justify-content:center;
+    text-align: center;
+
+    filter: drop-shadow(#9033D8 0px 0px 2px);
+    transition: ease-in-out .1s;
+}
+
+.wishlist-button:hover {
+    transform: scale(1.03);
+    transition: ease-in-out .1s;
+    filter: drop-shadow(#9033D8 0px 0px 7px);
+}
+
+.wishlist-button > p {
+    margin: auto 8px;
+}
+
+.wishlist-button > img {
+    max-height: 70%;
+    margin: auto 0;
+}
+
+/*#endregion */
+
+/*#region starbelly*/
+
+
 
 /*#endregion */
 
@@ -77,3 +153,31 @@ body {
 }
 
 /*#endregion */
+
+/*#region text*/
+
+@font-face {
+    font-family: Unamused;
+    src: url("Fonts/Unamusedfont-Regular.ttf.otf");
+}
+
+@font-face {
+    font-family: Lato;
+    src: url("Fonts/Lato-Regular.ttf");
+}
+
+h1 {
+    
+    font-family: Unamused;
+    font-size: 4vw;
+    color: white;
+}
+
+p {
+    font-family: Lato;
+    font-size: 1.3vw;
+    color: white;
+}
+
+/*#endregion */
+

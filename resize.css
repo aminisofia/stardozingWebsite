@@ -1,11 +1,3 @@
 @media (max-device-width: 800px){
 
-.header {
-    height: 155px;
-}
-    
-    .header-starbear {
-        top: 60px;
-        filter: brightness(.2%);
-    }
 }
