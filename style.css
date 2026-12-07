@@ -83,15 +83,15 @@ body {
 /*#region body*/
 
 .body {
-    background-image: url("Pics/Backgrounds/body-bg.png");
+    background-image: url("Pics/Backgrounds/body-bg-no-bears.png");
     background-repeat: no-repeat;
     background-size: 100%;
-    background-color: #0a0f29;
-    
+    background-color: #0e0623;
+
     display: flex;
     justify-content: center;
 }
-
+    
 .body-container {
     background: linear-gradient(90deg, rgba(15, 19, 56, 0.95) 0%, rgba(16, 22, 82, 0.95) 50%, rgba(15, 19, 56, 0.95) 100%);
     /*height: 1000px;*/
@@ -102,6 +102,8 @@ body {
     margin-bottom: 50px;
     
     padding-bottom: 3%;
+    
+    z-index: 2;
 }
 
 .body-header-image {
@@ -115,6 +117,12 @@ body {
 
 .body-section {
     margin: 50px auto;
+}
+
+.parallax-grass {
+    position: absolute;
+    width: 100%;
+    z-index: 1;
 }
 
 /*#endregion */
@@ -261,6 +269,7 @@ body {
 /*#region footer*/
 
 .footer {
+    z-index: 2;
     padding: 0;
     margin: 0;
 }
