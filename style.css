@@ -1,3 +1,8 @@
+:root {
+    --drop-shadow: drop-shadow(#12082c 4px 4px 2px);
+    --border-radius: 10px;
+}
+
 body {
     margin: 0;
 }
@@ -28,7 +33,7 @@ body {
 }
 
 .header-icons {
-    /*width: 50%;*/
+    width: 50%;
     height: 80px;
     display: flex;
     
@@ -41,14 +46,21 @@ body {
 
 .right-icons {
     margin-left: auto;
+    margin-right: 15px;
     justify-content: right;
     padding: 0;
 }
 
 .header-icons > a {
     width: 15%;
-    max-width: 70px;
+    max-width: 50px;
     margin: auto 0;
+
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-family: Unamused;
+    font-size: 22px;
     
     transition: ease-in-out .1s;
 }
@@ -85,13 +97,10 @@ body {
     background: linear-gradient(90deg, rgba(15, 19, 56, 0.95) 0%, rgba(16, 22, 82, 0.95) 50%, rgba(15, 19, 56, 0.95) 100%);
     /*height: 1000px;*/
     width: 60%;
-    border-radius: 20px;
+    border-radius: 30px;
     
     margin-top: 120px;
     margin-bottom: 50px;
-    
-    /*justify-content: center;*/
-    /*justify-items: center;*/
 }
 
 .body-header-image {
@@ -100,7 +109,7 @@ body {
     display: block;
     margin: 40px auto;
 
-    filter: drop-shadow(#150a33 4px 4px 2px);
+    filter: var(--drop-shadow);
 }
 
 .body-section {
@@ -122,12 +131,15 @@ body {
 .wishlist-gif {
     width: 20vw;
     max-width: 200px;
-    border-radius: 10px;
+    border-radius: var(--border-radius);
+
+    filter: var(--drop-shadow);
+
 }
 
 .wishlist-button {
     background-color: black;
-    border-radius: 10px;
+    border-radius: var(--border-radius);
 
     width: 85%;
     height: 5vw;
@@ -171,10 +183,13 @@ body {
     
     width: 80%;
     height: 250px;
+    padding: 10px 0;
 }
 
 .starbelly-gallery > img {
-    border-radius: 10px;
+    border-radius: var(--border-radius);
+    filter: var(--drop-shadow);
+
 }
 
 .gallery-first {
@@ -198,14 +213,32 @@ body {
     width: 80%;
     margin-left: auto;
     margin-right: auto;
+    
+    
 }
 
 .trailer > iframe {
     width: stretch;
     aspect-ratio: 16 / 9;
+
+    border-radius: var(--border-radius);
+    filter: var(--drop-shadow);
 }
 
 /*#endregion */
+
+/*#region socials*/
+
+.socials-section {
+    width: 70%;
+
+    display: flex;
+    column-count: 2;
+    column-gap: 5%;
+}
+
+/*#endregion */
+
 
 /*#region footer*/
 
@@ -238,9 +271,9 @@ h1 {
     font-family: Unamused;
     font-size: 2.5vw;
     color: white;
-    filter: drop-shadow(#150a33 4px 4px 2px);
+    filter: var(--drop-shadow);
     
-    margin: 5px;
+    margin: 0;
 }
 
 p {
