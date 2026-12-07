@@ -9,25 +9,47 @@ body {
     position: fixed;
     width: 100%;
     height: 80px;
+    
+    display: flex;
 
     /*background: linear-gradient(90deg, rgba(63, 40, 142, 50%) 0%, rgba(42, 27, 142, 50%) 50%, rgba(63, 40, 142, 50%) 100%);*/
     /*background: linear-gradient(rgb(17, 20, 75) 0%, rgb(20, 25, 80) 50%, rgb(17, 20, 75) 100%);*/
-    background: linear-gradient(90deg, rgba(14, 17, 70, 65%) 0%, rgba(9, 16, 87, 65%) 50%, rgba(14, 17, 70, 65%) 100%);
+    background: linear-gradient(90deg, rgba(15, 19, 56, 0.65) 0%, rgba(16, 22, 82, 0.65) 50%, rgba(15, 19, 56, 0.65) 100%);
 
+}
+
+.header-image {
+    position:absolute;
+    top: 0;
+    left: calc(50% - 30px);
+
+    height: 80px;
+    width: 80px;
 }
 
 .header-icons {
-    width: 100%;
-    height: 60px;
-    display: inline-flex;
+    /*width: 50%;*/
+    height: 80px;
+    display: flex;
     
-    margin-left: 10px;
-    margin-top: 10px;
-    gap: 6px;
+    gap: 0.5%;
+}
+
+.left-icons {
+    margin-left: 15px;
+}
+
+.right-icons {
+    margin-left: auto;
+    justify-content: right;
+    padding: 0;
 }
 
 .header-icons > a {
-    width: 55px;
+    width: 15%;
+    max-width: 70px;
+    margin: auto 0;
+    
     transition: ease-in-out .1s;
 }
 
@@ -37,12 +59,11 @@ body {
 }
 
 .header-icons > a > img {
-    width: stretch;
+    width: 100%;
     opacity: 90%;
 }
 
 .header-icons > a > img:hover {
-    width: stretch;
     opacity: 100%;
 }
 
@@ -51,7 +72,7 @@ body {
 /*#region body*/
 
 .body {
-    background-image: url("Pics/backgrounds/body-bg.png");
+    background-image: url("Pics/Backgrounds/body-bg.png");
     background-repeat: no-repeat;
     background-size: 100%;
     background-color: #0a0f29;
@@ -61,7 +82,7 @@ body {
 }
 
 .body-container {
-    background: linear-gradient(90deg, rgba(14, 17, 70, 95%) 0%, rgba(9, 16, 87, 95%) 50%, rgba(14, 17, 70, 95%) 100%);
+    background: linear-gradient(90deg, rgba(15, 19, 56, 0.95) 0%, rgba(16, 22, 82, 0.95) 50%, rgba(15, 19, 56, 0.95) 100%);
     /*height: 1000px;*/
     width: 60%;
     border-radius: 20px;
@@ -110,9 +131,7 @@ body {
 
     width: 85%;
     height: 5vw;
-    
-    margin: 0 auto;
-    
+
     display: flex;
     justify-content:center;
     text-align: center;
@@ -191,12 +210,12 @@ body {
 /*#region footer*/
 
 .footer {
-    bottom: 0;
-    margin: 0;
     padding: 0;
+    margin: 0;
 }
 
 .footer > img {
+    display: block;
     width: 100%;
 }
 
