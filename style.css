@@ -74,14 +74,16 @@ body {
 }
 
 .body-header-image {
-    width: 65%;
+    width: 55%;
     
     display: block;
-    margin: 20px auto;
+    margin: 40px auto;
+
+    filter: drop-shadow(#150a33 4px 4px 2px);
 }
 
 .body-section {
-    margin: 10px auto;
+    margin: 50px auto;
 }
 
 /*#endregion */
@@ -106,8 +108,10 @@ body {
     background-color: black;
     border-radius: 10px;
 
-    width: stretch;
+    width: 85%;
     height: 5vw;
+    
+    margin: 0 auto;
     
     display: flex;
     justify-content:center;
@@ -124,7 +128,7 @@ body {
 }
 
 .wishlist-button > p {
-    margin: auto 8px;
+    margin: auto 5px;
 }
 
 .wishlist-button > img {
@@ -136,7 +140,51 @@ body {
 
 /*#region starbelly*/
 
+.starbelly {
+    justify-items: center;
+    justify-content: center;
+}
 
+.starbelly-gallery {
+    overflow: hidden;
+    display: flex;
+    gap: 15px;
+    
+    width: 80%;
+    height: 250px;
+}
+
+.starbelly-gallery > img {
+    border-radius: 10px;
+}
+
+.gallery-first {
+    animation: bannermove 15s linear infinite;
+}
+
+@keyframes "bannermove" {
+    0% {
+        margin-left: 0px;
+    }
+    100% {
+        margin-left: -645px;
+    }
+}
+
+/*#endregion */
+
+/*#region trailer*/
+
+.trailer {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.trailer > iframe {
+    width: stretch;
+    aspect-ratio: 16 / 9;
+}
 
 /*#endregion */
 
@@ -169,14 +217,21 @@ body {
 h1 {
     
     font-family: Unamused;
-    font-size: 4vw;
+    font-size: 2.5vw;
     color: white;
+    filter: drop-shadow(#150a33 4px 4px 2px);
+    
+    margin: 5px;
 }
 
 p {
     font-family: Lato;
     font-size: 1.3vw;
     color: white;
+}
+
+p.small {
+    font-size: .9vw;
 }
 
 /*#endregion */
