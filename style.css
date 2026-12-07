@@ -100,6 +100,8 @@ body {
     
     margin-top: 120px;
     margin-bottom: 50px;
+    
+    padding-bottom: 3%;
 }
 
 .body-header-image {
@@ -236,12 +238,15 @@ body {
 .stardev-container {
     padding-top: 10px;
     width: 100%;
-    display: block;
-    column-count: 3;
-    gap: 15px;
+    
+    
+    display: grid;
+    grid-template-columns: repeat(3, 30%);
+    gap: 5%;
 }
 
 .stardev {
+
 }
 
 .stardev > img {
