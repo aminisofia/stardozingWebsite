@@ -299,6 +299,21 @@ body {
     filter: var(--drop-shadow);
 }
 
+.stardev-icons {
+    margin-top: 2%;
+    display: flex;
+    width: 100%;
+    gap: 5%;
+}
+
+.stardev-icons > a {
+    width: 30%;
+}
+
+.stardev-icons > a > img {
+    width: 100%;
+}
+
 /*#endregion */
 
 
