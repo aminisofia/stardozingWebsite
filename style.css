@@ -59,26 +59,29 @@ body {
     width: 15%;
     max-width: calc(var(--header-bar-height) - 30px);
     margin: auto 0;
+}
+
+.link-icon {
     text-align: center;
     text-decoration: none;
     color: white;
     font-family: Unamused;
     font-size: 22px;
-    
+
     transition: ease-in-out .1s;
 }
 
-.header-icons > a:hover {
+.link-icon:hover {
     transform: scale(1.1);
     transition: ease-in-out .1s;
 }
 
-.header-icons > a > img {
+.link-icon > img {
     width: 100%;
     opacity: 90%;
 }
 
-.header-icons > a > img:hover {
+.link-icon > img:hover {
     opacity: 100%;
 }
 
@@ -188,6 +191,7 @@ body {
     display: flex;
     justify-content:center;
     text-align: center;
+    text-decoration: none;
 
     filter: drop-shadow(#9033D8 0px 0px 2px);
     transition: ease-in-out .1s;
