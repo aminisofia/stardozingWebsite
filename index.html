@@ -1,58 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>stardozing</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="resize.css">
-    <link rel="icon" type="image/x-icon" href="Pics/pfp.jpg">
-<!--    <meta name="viewport" content="width=device-width, initial-scale=1.0">-->
+    <link rel="icon" type="image/x-icon" href="Pics/Graphics/stardozing-logo.png">
 </head>
+
 <body>
-    <div class = "bar">
-        <div class = "icons">
-<!--            <a href="https://store.steampowered.com/app/4740270/stardozing/">-->
-<!--                <img src="Pics/Icons/steam-brands-solid.png" alt = "steam icon">-->
-<!--            </a>-->
-            <a href="mailto:stardozing@gmail.com">
-                <img src="Pics/Icons/envelope-solid.png" alt = "email icon">
+
+    <div class="header">
+        
+        <img class="header-image" src="Pics/Graphics/stardozing-logo.png" alt="stardozing logo" draggable="false">
+        
+        <div class="header-icons left-icons">
+
+            <a class="link-icon" href="https://store.steampowered.com/app/4740270/?utm_source=Website" target="_blank">
+                <img src="Pics/Icons/steam-brands-solid.png" draggable="false" alt="icon for steam">
             </a>
-            <a href="https://www.instagram.com/stardozing/">
-                <img src="Pics/Icons/instagram-brands-solid.png" alt = "insta icon">
+
+            <a class="link-icon" href="https://discord.com/invite/2aEkRgcJME" target="_blank">
+                <img src="Pics/Icons/discord-brands-solid.png" draggable="false" alt="icon for steam">
             </a>
-            <a href="https://www.youtube.com/@stardozing">
-                <img src="Pics/Icons/youtube-brands-solid.png" alt = "youtube icon">
+
+            <a class="link-icon" href="https://www.instagram.com/stardozing/" target="_blank">
+                <img src="Pics/Icons/instagram-brands-solid.png" draggable="false" alt="icon for steam">
             </a>
+
+            <a class="link-icon" href="https://www.youtube.com/@stardozing" target="_blank">
+                <img src="Pics/Icons/youtube-brands-solid.png" draggable="false" alt="icon for steam">
+            </a>
+
+            <a class="link-icon" href="https://www.tiktok.com/@stardozing" target="_blank">
+                <img src="Pics/Icons/tiktok-brands-solid.png" draggable="false" alt="icon for tik tok">
+            </a>
+            
         </div>
+
+        <div class="header-icons right-icons">
+
+            <a class="link-icon" href="mailto:stardozing@gmail.com" target="_blank">
+                <img src="Pics/Icons/envelope-solid.png" draggable="false" alt="icon for steam">
+            </a>
+
+            <a class="link-icon" href="https://drive.google.com/drive/folders/1vUOjY2NG-sVWhdLdQYwwN-VsI9ka9Ii1?usp=sharing" target="_blank">
+                Press Kit
+            </a>
+
+
+        </div>
+    </div>
+    
+    <div class="body" id="body-bg">
+
+        <img class="parallax-grass" id="parallax-grass" src="Pics/Backgrounds/body-bg-grass.png" alt="parallax grass" draggable="false">
+
+        <img class="body-header-image" src="Pics/Graphics/stardozing-throw-your-friends.png" alt="stardozing throw your friends" draggable="false">
+
+        <div class="body-container">
+            
+            <div class="body-section wishlist-section">
+                
+                <div>
+                    
+                    <p>
+                        Work together and cave-dive in a <b>4 player adventure!</b> Platform through a procedurally generated
+                        cave system made up of colorful biomes and toss around silly items and your friends alike.
+                        Avoid the treacherous, bottomless pits and you'll get to hibernate in the planet's core–the
+                        ultimate napping spot!
+                    </p>
+
+                    <a class="wishlist-button" href="https://store.steampowered.com/app/4770730/stardozing_Demo/" target="_blank">
+                        <img src="Pics/Icons/steam-brands-solid.png" draggable="false" alt="icon for steam">
+                        <p>play demo</p>
+                    </a>
+                    
+                </div>
+                
+                <div>
+                    <img class ="wishlist-gif" src="Pics/GIFs/brown-bat.gif" alt="gif of brown starbear swinging a stalactite bat" draggable="false">
+                </div>
+                
+            </div>
+            
+            <div class="body-section starbelly">
+                <h1>what will YOUR star be?</h1>
+                
+                <div class="starbelly-gallery">
+                    
+                    <img class="gallery-first" src="Pics/StarbellyGallery/starbelly1.png" alt="starbelly 1 in carousel" draggable="false">
+                    <img src="Pics/StarbellyGallery/starbelly2.png" alt="starbelly 2 in carousel" draggable="false">
+                    <img src="Pics/StarbellyGallery/starbelly3.png" alt="starbelly 3 in carousel" draggable="false">
+                    <img src="Pics/StarbellyGallery/starbelly1.png" alt="starbelly 5 in carousel" draggable="false">
+                    <img src="Pics/StarbellyGallery/starbelly2.png" alt="starbelly 6 in carousel" draggable="false">
+                    <img src="Pics/StarbellyGallery/starbelly3.png" alt="starbelly 7 in carousel" draggable="false">
+                    <img src="Pics/StarbellyGallery/starbelly1.png" alt="starbelly 5 in carousel" draggable="false">
+
+                </div>
+                
+                <p style="margin: 0 0 2px">
+                    all starbears have a unique star belly.
+                </p>
+                
+                <p class="small" style="margin: 0">
+                    (psst... it's generated based on your steam id!)
+                </p>
+
+            </div>
+            
+            <div class="body-section trailer">
+                <iframe src="https://www.youtube.com/embed/HOJ7B_0qc10?si=bemLXwpHrb2SG5Ol" title="YouTube video player" frameborder="0" allow="accelerometer; clipboard-write; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            
+            <div class="body-section stardev-section">
+                <h1>meet the stardevs!</h1>
+                
+                <div class="stardev-container">
+
+                    <div class="stardev">
+                        <img src="Pics/Stardevs/sofie.png" alt="picture of sofia" draggable="false">
+                        <p class="small">Founder & Creative Director</p>
+                        <h2>sofia aminifard</h2>
+                        
+                        <div class="stardev-icons">
+                            <a class="link-icon" href="https://www.linkedin.com/in/sofia-aminifard/" target="_blank">
+                                <img src="Pics/Icons/linkedin-in-brands-solid.png" draggable="false" alt="icon for linkedin">
+                            </a>
+                            <a class="link-icon" href="https://www.sofiaminifard.com/" target="_blank">
+                                <img src="Pics/Icons/globe-solid.png" draggable="false" alt="icon for website">
+                            </a>a
+                        </div>
+                        
+                    </div>
+
+                    <div class="stardev">
+                        <img src="Pics/Stardevs/gabe.png" alt="picture of gabe" draggable="false">
+                        <p class="small">3D Artist</p>
+                        <h2>gabe groenwold</h2>
+
+                        <div class="stardev-icons">
+                            <a class="link-icon" href="https://www.linkedin.com/in/gabe-groenwold/" target="_blank">
+                                <img src="Pics/Icons/linkedin-in-brands-solid.png" draggable="false" alt="icon for linkedin">
+                            </a>
+                        </div>
+                        
+                    </div>
+
+                    <div class="stardev">
+                        <img src="Pics/Stardevs/ava.png" alt="picture of ava" draggable="false">
+                        <p class="small">Marketing & Community</p>
+                        <h2>ava johnson</h2>
+
+                        <div class="stardev-icons">
+                            <a class="link-icon" href="https://www.linkedin.com/in/avarielle/" target="_blank">
+                                <img src="Pics/Icons/linkedin-in-brands-solid.png" draggable="false" alt="icon for linkedin">
+                            </a>
+                        </div>
+                        
+                    </div>
+
+                    <div class="stardev">
+                        <img src="Pics/Stardevs/tate.png" alt="picture of tate" draggable="false">
+                        <p class="small">Sound & Programming</p>
+                        <h2>tate maguire</h2>
+
+                        <div class="stardev-icons">
+                            <a class="link-icon" href="https://www.linkedin.com/in/tate-maguire/" target="_blank">
+                                <img src="Pics/Icons/linkedin-in-brands-solid.png" draggable="false" alt="icon for linkedin">
+                            </a>
+                            <a class="link-icon" href="https://tatemaguire.games/" target="_blank">
+                                <img src="Pics/Icons/globe-solid.png" draggable="false" alt="icon for website">
+                            </a>
+                        </div>
+                        
+                    </div>
+
+                    <div class="stardev">
+                        <img src="Pics/Stardevs/julia2.png" alt="picture of julia" draggable="false">
+                        <p class="small">Programming & Design</p>
+                        <h2>julia manou</h2>
+
+                        <div class="stardev-icons">
+                            <a class="link-icon" href="https://www.linkedin.com/in/juliamanou/" target="_blank">
+                                <img src="Pics/Icons/linkedin-in-brands-solid.png" draggable="false" alt="icon for linkedin">
+                            </a>
+                            <a class="link-icon" href="https://lichenbell.itch.io/" target="_blank">
+                                <img src="Pics/Icons/itch-io-brands-solid.png" draggable="false" alt="icon for itch io">
+                            </a>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="stardev">
+                        <img src="Pics/Stardevs/aegis.png" alt="picture of aegis" draggable="false">
+                        <p class="small">Lead Engineer</p>
+                        <h2>aegis michael</h2>
+
+                        <div class="stardev-icons">
+                            <a class="link-icon" href="https://www.linkedin.com/in/aegis-michael/" target="_blank">
+                                <img src="Pics/Icons/linkedin-in-brands-solid.png" draggable="false" alt="icon for linkedin">
+                            </a>
+                            <a class="link-icon" href="https://www.aegismichael.com/" target="_blank">
+                                <img src="Pics/Icons/globe-solid.png" draggable="false" alt="icon for website">
+                            </a>
+                            <a class="link-icon" href="https://aegishehe.itch.io/" target="_blank">
+                                <img src="Pics/Icons/itch-io-brands-solid.png" draggable="false" alt="icon for itch io">
+                            </a>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                
+                <p class="email-text">email
+                    <a href="mailto:stardozing@gmail.com" target="_blank">stardozing@gmail.com</a>
+                    for inquiries.</p>
+                
+            </div>
+            
+        </div>
+
+        <div class="footer-grass">
+            <img src="Pics/Backgrounds/body-bg-grass.png" alt="footer grass" draggable="false">
+        </div>
+
+
     </div>
 
-    <div class = "box">
-        <div class = "cat">
-            <img src="Pics/catbear.png" alt="a starbear">
-        </div>
-        <div class="header">
-            <img src="Pics/texturedLogo.png" alt="stardozing header">
-            <h1>team-up, cave-dive, and throw your friends in stardozing! work your way to the bottom of a deep, procedurally generated cave, tossing around the items you find along the way and up to 3 other players.</h1>
-        </div>
-        <div class = "buttons">
-            <a href="https://store.steampowered.com/app/4740270/?utm_source=Website" target="_blank">
-                <div class = "steam">
-                    <img src="Pics/Icons/steam-white.png" alt="stardozing's discord">
-                    <h2>wishlist now!</h2>
-                </div>
-            </a>
-            <a href="https://discord.com/invite/2aEkRgcJME" target="_blank">
-                <div class = "discord">
-                    <img src="Pics/Icons/discord-brands-solid.png" alt="stardozing's discord server">
-                    <h2>join our discord</h2>
-                </div>
-            </a>
-        </div>
+    <div class="footer" id="footer">
+        <img src="Pics/Graphics/footer.png" alt="footer" draggable="false">
     </div>
-    <div class = "stickers">
-        <!--            <img src="Pics/Stickers/blush.png" alt="blushing starbear">-->
-        <img src="Pics/Stickers/despair.png" alt="doomed starbear">
-        <!--            <img src="Pics/Stickers/tadaa.png" alt="excited starbear">-->
-    </div>
+
+
+
 </body>
+
+<script src="ParallaxBackground.js"></script>
+
 </html>
