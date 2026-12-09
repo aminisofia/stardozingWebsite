@@ -174,7 +174,16 @@ body {
 }
 
 .mobile-wishlist-gif {
+    width: 60%;
+    border-radius: var(--border-radius);
+    filter: var(--drop-shadow);
+    
     display: none;
+}
+
+.mobile-wishlist-gif > img {
+    width: stretch;
+    border-radius: var(--border-radius);
 }
 
 .wishlist-gif {
@@ -183,6 +192,11 @@ body {
     border-radius: var(--border-radius);
     
     filter: var(--drop-shadow);
+}
+
+.wishlist-gif > img {
+    width: stretch;
+    border-radius: var(--border-radius);
 }
 
 .wishlist-button {
@@ -223,6 +237,7 @@ body {
 .starbelly {
     justify-items: center;
     justify-content: center;
+    text-align: center;
 }
 
 .starbelly-gallery {
@@ -282,19 +297,21 @@ body {
 }
 
 .stardev-container {
-    padding-top: 10px;
+    /*padding-top: 10px;*/
+    margin-top: 10px;
+    margin-bottom: 10px;
     width: 100%;
-    padding-bottom: 10px;
+    min-height: fit-content;
     
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: minmax(auto, 1fr);
-    gap: 5%;
+    gap: 20px;
 }
 
 .stardev {
     justify-items: center;
-    min-height: 100%;
+    /*min-height: 100%;*/
+    height: 100%;
 }
 
 .stardev > img {
@@ -306,8 +323,8 @@ body {
 .stardev-icons {
     margin-top: 2%;
     display: flex;
+    grid-template-columns: 1fr 1fr 1fr;
     width: 60%;
-    gap: 5%;
     
     justify-content: center;
 }

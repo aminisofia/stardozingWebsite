@@ -32,10 +32,6 @@
     }
     
     .mobile-wishlist-gif {
-        width: 100%;
-        border-radius: var(--border-radius);
-        filter: var(--drop-shadow);
-
         display: inline;
     }
     
@@ -61,7 +57,7 @@
     /*#region text*/
     
     h1 {
-        font-size: 28px;
+        font-size: 34px;
     }
     
     h2 {
