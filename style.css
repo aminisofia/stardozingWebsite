@@ -169,8 +169,11 @@ body {
 }
 
 .wishlist-section > div {
+    justify-content: center;
+    justify-items: center;
+    
+    align-content: center;
     align-items: center;
-    align-content:center;
 }
 
 .mobile-wishlist-gif {
@@ -327,6 +330,7 @@ body {
     width: 60%;
     
     justify-content: center;
+    justify-items: center;
 }
 
 .stardev-icons > a {

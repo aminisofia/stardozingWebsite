@@ -32,7 +32,7 @@
     }
     
     .mobile-wishlist-gif {
-        display: inline;
+        display: flex;
     }
     
     .wishlist-gif {
@@ -61,19 +61,17 @@
     }
     
     h2 {
-        font-size: 22px;
+        font-size: 26px;
     }
     
     p {
-        font-size: 18px;
+        font-size: 20px;
     }
     
     p.small {
-        font-size: 14px;
+        font-size: 17px;
     }
     
-    
-
     /*#endregion*/
     
 }
