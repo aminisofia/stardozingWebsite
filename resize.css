@@ -1,7 +1,7 @@
 @media (max-device-width: 600px){
     
     :root {
-        --header-bar-height: 140px;
+        --header-bar-height: 160px;
         --body-section-padding: 15%;
         --body-section-width: 80%;
     }
