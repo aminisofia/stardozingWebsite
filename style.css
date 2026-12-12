@@ -1,8 +1,8 @@
 :root {
     --drop-shadow: drop-shadow(#12082c 4px 4px 2px);
     --border-radius: 10px;
-    
-    --header-bar-height: 70px;
+
+    --header-bar-height: 4vw;
     
     --body-section-padding: 7.5%;
     --body-section-width: 75%;
@@ -170,7 +170,7 @@ body {
 
 .wishlist-section > div {
     justify-content: center;
-    justify-items: center;
+    /*justify-items: center;*/
     
     align-content: center;
     align-items: center;
@@ -256,7 +256,6 @@ body {
 .starbelly-gallery > img {
     border-radius: var(--border-radius);
     filter: var(--drop-shadow);
-
 }
 
 .gallery-first {
@@ -269,6 +268,15 @@ body {
     }
     100% {
         margin-left: -645px;
+    /*   
+     
+     starbelly image width: 200px
+     gap width: 15px
+     
+     with x images,
+     margin left should be -215 * x
+     
+     */
     }
 }
 
@@ -344,7 +352,6 @@ body {
 }
 
 /*#endregion */
-
 
 /*#region footer*/
 
