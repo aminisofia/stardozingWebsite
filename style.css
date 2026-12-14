@@ -174,10 +174,13 @@ body {
     
     align-content: center;
     align-items: center;
+    
+    max-width: var(--body-section-width);
 }
 
 .mobile-wishlist-gif {
     width: 60%;
+
     border-radius: var(--border-radius);
     filter: var(--drop-shadow);
     
@@ -195,6 +198,10 @@ body {
     border-radius: var(--border-radius);
     
     filter: var(--drop-shadow);
+}
+
+.starbear-photography {
+    max-width: 300px;
 }
 
 .wishlist-gif > img {
@@ -218,10 +225,20 @@ body {
     transition: ease-in-out .1s;
 }
 
+/*special wishlist button variation for google forms*/
+.google-forms-button {
+    background-color: #5746e1;
+    filter: drop-shadow(black 0px 0px 2px);
+}
+
 .wishlist-button:hover {
     transform: scale(1.03);
     transition: ease-in-out .1s;
     filter: drop-shadow(#9033D8 0px 0px 7px);
+}
+
+.google-forms-button:hover {
+    filter: drop-shadow(black 0px 0px 7px);
 }
 
 .wishlist-button > p {
