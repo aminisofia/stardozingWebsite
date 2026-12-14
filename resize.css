@@ -28,7 +28,7 @@
         width: var(--body-section-width);
         
         display: grid;
-        grid-template-columns: auto;
+        grid-template-columns: 100%;
     }
     
     .mobile-wishlist-gif {

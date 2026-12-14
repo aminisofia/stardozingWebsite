@@ -166,6 +166,7 @@ body {
     column-count: 2;
     column-gap: 5%;
     justify-items: center;
+    justify-content: center;
 }
 
 .wishlist-section > div {
@@ -175,11 +176,12 @@ body {
     align-content: center;
     align-items: center;
     
-    max-width: var(--body-section-width);
+    /*max-width: var(--body-section-width);*/
 }
 
 .mobile-wishlist-gif {
     width: 60%;
+    margin-bottom: 20px;
 
     border-radius: var(--border-radius);
     filter: var(--drop-shadow);
