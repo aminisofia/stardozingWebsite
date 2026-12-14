@@ -174,10 +174,13 @@ body {
     
     align-content: center;
     align-items: center;
+    
+    max-width: var(--body-section-width);
 }
 
 .mobile-wishlist-gif {
     width: 60%;
+
     border-radius: var(--border-radius);
     filter: var(--drop-shadow);
     
@@ -195,6 +198,10 @@ body {
     border-radius: var(--border-radius);
     
     filter: var(--drop-shadow);
+}
+
+.starbear-photography {
+    max-width: 300px;
 }
 
 .wishlist-gif > img {
